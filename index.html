@@ -104,8 +104,6 @@
       }
     }
     const heroCarousel=document.getElementById("hero-carousel");
-    heroCarousel.addEventListener("mouseenter",()=>clearInterval(heroTimer));
-    heroCarousel.addEventListener("mouseleave",restartHeroSlides);
     heroCarousel.addEventListener("mousemove",event=>{
       const box=heroCarousel.getBoundingClientRect();
       const x=(event.clientX-box.left)/box.width-.5;
